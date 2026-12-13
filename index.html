@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Cut Studio | Men's Salon & Grooming</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body { background: #0f0f13; color: #fff; line-height: 1.6; }
+    
+    /* Navbar */
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: rgba(15,15,19,0.95); position: sticky; top: 0; border-bottom: 1px solid #262630; z-index: 100; }
+    .logo { font-size: 1.3rem; font-weight: 800; color: #f5b942; letter-spacing: 1px; }
+    .nav-btn { background: #25D366; color: #000; padding: 8px 16px; border-radius: 25px; text-decoration: none; font-weight: 700; font-size: 0.9rem; }
+
+    /* Hero */
+    .hero { text-align: center; padding: 70px 20px 50px; background: radial-gradient(circle at top, #2a2112, #0f0f13 70%); }
+    .badge { display: inline-block; background: rgba(245,185,66,0.15); color: #f5b942; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; margin-bottom: 16px; }
+    .hero h1 { font-size: 2.3rem; margin-bottom: 12px; line-height: 1.2; }
+    .hero h1 span { color: #f5b942; }
+    .hero p { color: #b5b5c0; max-width: 500px; margin: 0 auto 28px; font-size: 1rem; }
+    .cta-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: #f5b942; color: #000; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .btn-outline { border: 1px solid #444; color: #fff; padding: 14px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+
+    /* Services */
+    .section { padding: 50px 20px; max-width: 900px; margin: 0 auto; }
+    .section-title { text-align: center; font-size: 1.8rem; margin-bottom: 8px; }
+    .section-sub { text-align: center; color: #9a9aa6; margin-bottom: 32px; font-size: 0.95rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .card { background: #181820; border: 1px solid #262630; padding: 20px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; }
+    .card h3 { font-size: 1.05rem; margin-bottom: 4px; }
+    .card p { font-size: 0.85rem; color: #9a9aa6; }
+    .price { font-size: 1.2rem; font-weight: 800; color: #f5b942; white-space: nowrap; margin-left: 12px; }
+
+    /* Offer Banner */
+    .offer { background: linear-gradient(135deg, #f5b942, #d48c1c); color: #000; text-align: center; padding: 36px 20px; border-radius: 16px; margin: 20px auto; max-width: 860px; }
+    .offer h2 { font-size: 1.6rem; margin-bottom: 8px; }
+    .offer p { font-weight: 600; margin-bottom: 18px; }
+    .offer a { background: #000; color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; }
+
+    /* Booking Form */
+    .booking-box { background: #181820; border: 1px solid #262630; padding: 28px 20px; border-radius: 14px; max-width: 500px; margin: 0 auto; }
+    .booking-box input, .booking-box select { width: 100%; padding: 12px; margin-bottom: 14px; border-radius: 8px; border: 1px solid #333; background: #0f0f13; color: #fff; font-size: 0.95rem; }
+    .booking-box button { width: 100%; background: #25D366; color: #000; border: none; padding: 14px; border-radius: 8px; font-weight: 800; font-size: 1rem; cursor: pointer; }
+
+    /* Footer */
+    footer { text-align: center; padding: 30px 20px; border-top: 1px solid #262630; color: #888; font-size: 0.85rem; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">ROYAL CUT</div>
+    <a href="#book" class="nav-btn">Book Now</a>
+  </nav>
+
+  <section class="hero">
+    <div class="badge">⭐ 4.9 Rated Local Grooming Studio</div>
+    <h1>Look Sharp. Feel <span>Confident.</span></h1>
+    <p>Premium haircuts, beard styling, aur facial grooming—ab bina line mein lage seedha WhatsApp pe apna slot book karein.</p>
+    <div class="cta-group">
+      <a href="#book" class="btn-primary">Book Appointment</a>
+      <a href="#services" class="btn-outline">View Rate Card</a>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <h2 class="section-title">Popular Services</h2>
+    <p class="section-sub">Transparent pricing, zero hidden charges</p>
+    <div class="grid">
+      <div class="card">
+        <div><h3>Classic / Fade Haircut</h3><p>Wash + Styling included</p></div>
+        <div class="price">₹150</div>
+      </div>
+      <div class="card">
+        <div><h3>Beard Trim & Shape</h3><p>Hot towel finish</p></div>
+        <div class="price">₹100</div>
+      </div>
+      <div class="card">
+        <div><h3>Haircut + Beard Combo</h3><p>Best seller package</p></div>
+        <div class="price">₹220</div>
+      </div>
+      <div class="card">
+        <div><h3>D-Tan + Glow Facial</h3><p>45 mins relaxing session</p></div>
+        <div class="price">₹499</div>
+      </div>
+    </div>
+  </section>
+
+  <div style="padding: 0 20px;">
+    <section class="offer">
+      <h2>🔥 First Visit Special: 20% OFF</h2>
+      <p>Online slot book karne par Haircut + Beard Combo sirf ₹199 mein!</p>
+      <a href="#book">Claim Offer Now</a>
+    </section>
+  </div>
+
+  <section class="section" id="book">
+    <h2 class="section-title">Instant WhatsApp Booking</h2>
+    <p class="section-sub">Apna naam aur service select karein, turant slot confirm ho jayega</p>
+    <div class="booking-box">
+      <input type="text" id="name" placeholder="Aapka Naam" required />
+      <select id="service">
+        <option value="Haircut + Beard Combo (₹220)">Haircut + Beard Combo (₹220)</option>
+        <option value="Classic / Fade Haircut (₹150)">Classic / Fade Haircut (₹150)</option>
+        <option value="Beard Trim & Shape (₹100)">Beard Trim & Shape (₹100)</option>
+        <option value="D-Tan + Glow Facial (₹499)">D-Tan + Glow Facial (₹499)</option>
+      </select>
+      <input type="text" id="time" placeholder="Preferred Time (e.g. Aaj shaam 6 baje)" required />
+      <button onclick="bookWhatsApp()">WhatsApp Pe Book Karein</button>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Royal Cut Studio</strong> | Open Daily: 9:00 AM – 10:00 PM</p>
+    <p style="margin-top: 6px;">Demo Website Built for Local Businesses</p>
+  </footer>
+
+  <script>
+    function bookWhatsApp() {
+      const name = document.getElementById('name').value || 'Customer';
+      const service = document.getElementById('service').value;
+      const time = document.getElementById('time').value || 'Today';
+      const phone = "919999999999"; // Client ka WhatsApp number yahan daalna
+      const msg = `Namaste! Mera naam ${name} hai. Mujhe "${service}" ke liye ${time} ka slot book karna hai.`;
+      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+  </script>
+
+</body>
+</html>
